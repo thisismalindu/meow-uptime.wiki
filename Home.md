@@ -6,13 +6,13 @@ Nothing in `docs/` is required for the application to run. These Markdown files 
 
 ## Recommended reading order
 
-1. [The big picture](01-big-picture.md) — what the application does and how its pieces communicate.
-2. [Getting started](02-getting-started.md) — tools, installation, configuration, and running locally.
-3. [Web and JavaScript concepts](03-web-and-javascript-concepts.md) — the vocabulary used throughout the code.
-4. [Data and monitoring logic](04-data-and-monitoring.md) — the database and the `UP`/`DOWN` state machine.
-5. [Testing, Docker, CI, and deployment](05-testing-and-deployment.md) — how the project is checked and shipped.
-6. [Security, limitations, and next steps](06-security-and-limitations.md) — what is intentionally simple and what production software would add.
-7. [File reference](files/README.md) — every project-owned file, with its code and a plain-English walkthrough.
+1. [The big picture](01-big-picture) — what the application does and how its pieces communicate.
+2. [Getting started](02-getting-started) — tools, installation, configuration, and running locally.
+3. [Web and JavaScript concepts](03-web-and-javascript-concepts) — the vocabulary used throughout the code.
+4. [Data and monitoring logic](04-data-and-monitoring) — the database and the `UP`/`DOWN` state machine.
+5. [Testing, Docker, CI, and deployment](05-testing-and-deployment) — how the project is checked and shipped.
+6. [Security, limitations, and next steps](06-security-and-limitations) — what is intentionally simple and what production software would add.
+7. [File reference](files/README) — every project-owned file, with its code and a plain-English walkthrough.
 
 ## Repository map
 
