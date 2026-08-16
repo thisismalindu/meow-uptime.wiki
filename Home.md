@@ -2,8 +2,6 @@
 
 This folder explains the whole repository as if you are new to Node.js, web development, databases, testing, containers, and deployment.
 
-Nothing in `docs/` is required for the application to run. These Markdown files are a learning companion for the real files one directory above.
-
 ## Recommended reading order
 
 1. [The big picture](01-big-picture) — what the application does and how its pieces communicate.
