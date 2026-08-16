@@ -12,7 +12,7 @@ Nothing in `docs/` is required for the application to run. These Markdown files 
 4. [Data and monitoring logic](04-data-and-monitoring) — the database and the `UP`/`DOWN` state machine.
 5. [Testing, Docker, CI, and deployment](05-testing-and-deployment) — how the project is checked and shipped.
 6. [Security, limitations, and next steps](06-security-and-limitations) — what is intentionally simple and what production software would add.
-7. [File reference](files/file-reference) — every project-owned file, with its code and a plain-English walkthrough.
+7. [File reference](file-reference) — every project-owned file, with its code and a plain-English walkthrough.
 
 ## Repository map
 
